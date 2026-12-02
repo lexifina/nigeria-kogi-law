@@ -1,0 +1,21 @@
+{
+ "corpus": "ng/kogi/acts",
+ "path": "nigeria/kogi/acts",
+ "acts": 2,
+ "future_branch": "future",
+ "publisher": "Kogi State Government",
+ "name": "Kogi State",
+ "code": "NG-KO",
+ "language": "en",
+ "coverage": "2 acts, 2 dated versions from 2024-01-24 to 2025-12-12; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2024-01-24",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Kogi State Government.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
