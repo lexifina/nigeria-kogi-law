@@ -6,8 +6,8 @@ This record holds official English legislative texts published by the Kogi State
 
 | Act folder | Text and scope | In force |
 | --- | --- | --- |
-| `revenue-administration-law-2024/` | Revenue Administration Law 2024, as enacted, sections 1-99. Section 100 and its schedule are not yet included. | 2024-01-24 |
-| `executive-order-no-3-2025-haulage-fees/` | Executive Order No. 3 of 2025: current source text, oldest version available. Single file containing the gazette notice, recitals, all eight clauses and execution text. | 2025-12-12 |
+| `law/2024/revenue-administration/` | Revenue Administration Law 2024, as enacted, sections 1-99. Section 100 and its schedule are not yet included. | 2024-01-24 |
+| `order/2025/3-haulage-fees/` | Executive Order No. 3 of 2025: current source text, oldest version available. Single file containing the gazette notice, recitals, all eight clauses and execution text. | 2025-12-12 |
 
 The Government's [Bills & Laws page](https://kogistate.gov.ng/bills-laws-odc/) lists laws, regulations, orders and proposed bills. This record covers only the instruments above. Later amendments are not reconstructed. The revenue-law schedule remains a material completeness gap. Other listed instruments still require verification; bills and annual appropriation instruments are outside this record.
 
